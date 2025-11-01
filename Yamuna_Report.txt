@@ -1,0 +1,10 @@
+Report for Yamuna (Sat Nov 01 10:58:33 IST 2025)
+Water Level: 5.740368075097372
+Flow Rate: 86.17467100123234
+Pollution Index: 4.122918811472287
+
+Report for Yamuna (Sat Nov 01 10:58:40 IST 2025)
+Water Level: 39.87468555880923
+Flow Rate: 146.8179137613373
+Pollution Index: 1.2818173887156803
+

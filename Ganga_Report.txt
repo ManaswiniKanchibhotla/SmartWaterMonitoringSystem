@@ -1,0 +1,10 @@
+Report for Ganga (Sat Nov 01 10:58:33 IST 2025)
+Water Level: 18.521931073358118
+Flow Rate: 79.07322588495337
+Pollution Index: 8.63507365600883
+
+Report for Ganga (Sat Nov 01 10:58:40 IST 2025)
+Water Level: 73.89687853808451
+Flow Rate: 129.44194359154756
+Pollution Index: 11.203836462525498
+
